@@ -1,0 +1,98 @@
+header{
+    background-color: #A5AA92;
+    color: #FFFFFF;
+}
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+}
+.div-principal-header{
+    display:flex; 
+    gap:160px;
+    color: #FAF9F6;
+}
+.logo-image{
+    width: 90px;
+    height: 90px;
+}
+.nome{
+    font-family: 'Poppins';
+    font-size: 20px;
+    margin-top:20px;
+    color: #FAF9F6;
+    cursor:default;
+}
+.profissao{
+    font-family: 'San-serif';
+    font-size: 16px;
+    margin-top:-12px;
+    cursor:default;
+}
+.crp{
+    font-family: 'San-serif';
+    font-size:11px;
+    margin-top:-12px;
+    cursor:default;
+}
+.infos{
+    display:flex;
+    flex-direction: column;
+    margin-top:-6px;
+}
+.menu{
+    display:flex; 
+    gap:40px;
+    margin-top: 25px;
+    margin-left:80px;
+}
+.menu a{
+    font-size:17px;
+    color: #FAF9F6;
+    text-decoration: none;
+    font-weight:bold;
+    position: relative;
+}
+.menu a::after{
+    content: "";
+    position:absolute;
+
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:2px;
+    background: #5F6655;
+    transition: width 0.3s ease;
+}
+.menu a:hover::after{
+    width: 100%;
+}
+
+.logotipo{
+    display: flex;
+    gap: 13px;
+    margin-top: 10px;
+    margin-left: 9px; 
+    margin-bottom:10px;
+}
+.botao-header{
+    padding: 10px;
+    margin-top:30px;
+    margin-right:10px;
+    width:200px;
+    border: 2px solid;
+    border-radius:8%;
+    border-right-style:hidden;
+    border-left-style:hidden;
+    cursor:pointer;
+    background-color:#5F6655;
+    color:#FAF9F6;
+    font-size:18px;
+    font-weight:bold;
+    transition: transform 0.3s ease;
+}
+.botao-header:hover{
+    color:#5F6655;
+    background-color:#FAF9F6;
+    transform:scale(1.1);
+    box-shadow: 2px 2px 4px #FAF9F6;
+}
